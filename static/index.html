@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AuditIQ — Enterprise Audit &amp; Compliance</title>
+<style>
+:root{--bg:#0f172a;--panel:#1e293b;--panel2:#16233a;--text:#e2e8f0;--muted:#94a3b8;--border:#334155;--accent:#38bdf8;--danger:#f87171;--warn:#fbbf24;--ok:#34d399}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:20px 24px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+h1{margin:0;font-size:22px}h1 span{color:var(--accent)}
+.sub{color:var(--muted);font-size:13px;margin-top:4px}
+main{max-width:1100px;margin:0 auto;padding:20px 16px 60px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:18px;margin-bottom:16px}
+h2{margin:0 0 12px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.stat{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:14px}
+.stat b{font-size:24px;display:block}.stat span{color:var(--muted);font-size:12px}
+button{background:var(--accent);color:#082f49;border:0;border-radius:6px;padding:9px 14px;font-weight:600;cursor:pointer;margin:4px 4px 4px 0}
+button.ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
+button.danger{background:var(--danger);color:#450a0a}button.ok{background:var(--ok);color:#052e16}
+button:disabled{opacity:.5;cursor:not-allowed}
+input,select,textarea{background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:8px;margin:4px 4px 4px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--muted)}.badge{padding:2px 8px;border-radius:20px;font-size:12px;background:#334155}
+.badge.high{background:#7f1d1d}.badge.med{background:#78350f}.badge.pending{background:#1e3a5f}.badge.approved{background:#14532d}.badge.rejected{background:#7f1d1d}.badge.escalated{background:#581c87}
+.bar-row{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13px}.bar-label{width:130px;color:var(--muted)}.bar{height:14px;background:var(--accent);border-radius:3px;min-width:2px}
+#status{color:var(--muted);font-size:13px;white-space:pre-wrap}
+pre{background:#0b1220;border:1px solid var(--border);border-radius:8px;padding:12px;overflow:auto;font-size:12px;max-height:420px}
+.reason{color:var(--muted);font-size:12px}
+@media(max-width:640px){table{font-size:12px}.bar-label{width:90px}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Audit<span>IQ</span></h1><div class="sub">AI-powered enterprise audit &amp; compliance — synthetic data only. Not a certified audit tool.</div></div>
+  <div class="sub" id="health">Checking /health…</div>
+</header>
+<main>
+  <div class="card"><h2>1 · Load data</h2>
+    <input type="file" id="csvFile" accept=".csv">
+    <button id="uploadBtn">Upload CSV</button>
+    <button id="genBtn">Generate 2,000 synthetic transactions</button>
+    <button class="ghost" id="sampleBtn">Load sample (200 rows)</button>
+    <button class="ghost danger" id="resetBtn">Reset all data</button>
+    <div id="status"></div>
+  </div>
+
+  <div class="card"><h2>2 · Run analysis</h2>
+    <button id="analyzeBtn">Run anomaly detection</button>
+    <span class="sub">IsolationForest + explainable rule boosts. Findings with risk ≥ 50 are created.</span>
+    <div class="grid" id="stats" style="margin-top:14px"></div>
+  </div>
+
+  <div class="card"><h2>Risk by department &amp; risk distribution</h2>
+    <div id="deptBars"></div><div id="distBars" style="margin-top:12px"></div>
+  </div>
+
+  <div class="card"><h2>Findings</h2>
+    <select id="statusFilter"><option value="">All statuses</option><option>pending</option><option>approved</option><option>rejected</option><option>escalated</option></select>
+    <input id="minRisk" type="number" min="0" max="100" value="0" style="width:90px" placeholder="Min risk">
+    <button id="filterBtn">Apply filters</button>
+    <div style="overflow:auto"><table><thead><tr><th>ID</th><th>Vendor / amount</th><th>Risk</th><th>Reasons &amp; citations</th><th>Status</th><th>Review</th></tr></thead><tbody id="findingsBody"><tr><td colspan="6">No findings yet — load data and run analysis.</td></tr></tbody></table></div>
+  </div>
+
+  <div class="card"><h2>Document intelligence</h2>
+    <input type="file" id="docFile" accept=".txt,.md,.csv">
+    <button id="docBtn">Upload document</button>
+    <input id="searchQ" placeholder="e.g. duplicate payments to the same vendor" style="width:320px;max-width:100%">
+    <button id="searchBtn">Search rulebook</button>
+    <div id="citations"></div>
+  </div>
+
+  <div class="card"><h2>Audit report</h2>
+    <button id="reportBtn">Generate report (JSON)</button>
+    <button class="ghost" id="reportMdBtn">View as Markdown</button>
+    <pre id="reportOut">Report not generated yet.</pre>
+  </div>
+</main>
+<script>
+const KEY = "dev-auditiq-key";
+const H = {"X-API-Key": KEY};
+const $ = id => document.getElementById(id);
+function setStatus(m){ $("status").textContent = m; }
+async function api(path, opts={}){
+  const r = await fetch(path, {headers:{...H, ...(opts.headers||{})}, ...opts});
+  const t = await r.text();
+  let j; try{ j = JSON.parse(t); }catch{ j = {raw:t}; }
+  if(!r.ok) throw new Error(j.detail || t || ("HTTP "+r.status));
+  return j;
+}
+async function loadHealth(){
+  try{ const h = await fetch("/health").then(r=>r.json()); $("health").textContent = `● ${h.status} · ${h.transactions} transactions · ${h.findings} findings`; }
+  catch{ $("health").textContent = "Health check failed"; }
+}
+function bars(el, entries, max){
+  $(el).innerHTML = entries.map(([k,v])=>{
+    const w = max ? Math.round(v/max*100) : 0;
+    return `<div class="bar-row"><div class="bar-label">${k}</div><div class="bar" style="width:${w}%"></div><div>${v}</div></div>`;
+  }).join("") || "<div class='sub'>No data yet.</div>";
+}
+async function loadStats(){
+  try{
+    const s = await api("/api/stats");
+    $("stats").innerHTML = `
+      <div class="stat"><b>${s.transactions}</b><span>Transactions</span></div>
+      <div class="stat"><b>$${s.total_amount.toLocaleString()}</b><span>Total amount</span></div>
+      <div class="stat"><b>${s.findings}</b><span>Findings</span></div>
+      <div class="stat"><b>${s.high_risk}</b><span>High risk (≥70)</span></div>`;
+    const dept = Object.entries(s.risk_by_department).map(([k,v])=>[`${k} (avg ${v.avg_risk})`, v.findings]);
+    bars("deptBars", dept, Math.max(1, ...dept.map(d=>d[1])));
+    const dist = Object.entries(s.risk_distribution);
+    bars("distBars", dist, Math.max(1, ...dist.map(d=>d[1])));
+  }catch(e){ setStatus("Stats failed: "+e.message); }
+}
+async function loadFindings(){
+  try{
+    const st = $("statusFilter").value, mr = $("minRisk").value || 0;
+    const q = new URLSearchParams({min_risk: mr}); if(st) q.set("status", st);
+    const d = await api("/api/findings?"+q);
+    if(!d.findings.length){ $("findingsBody").innerHTML = "<tr><td colspan='6'>No findings match these filters.</td></tr>"; return; }
+    $("findingsBody").innerHTML = d.findings.map(f=>`<tr>
+      <td>#${f.id}</td>
+      <td><b>${f.vendor||""}</b><br>$${(f.amount||0).toLocaleString()} · ${f.date||""}<br><span class="reason">${f.category||""} · ${f.department||""}</span></td>
+      <td><span class="badge ${f.risk_score>=70?"high":"med"}">${f.risk_score}/100</span><br><span class="reason">anomaly ${f.anomaly_score}</span></td>
+      <td>${f.reasons.map(r=>`<div class="reason">• ${r}</div>`).join("")}
+          ${f.rule_citations.map(c=>`<div class="reason">Citation: <b>${c.rule_id}</b> — ${c.excerpt.slice(0,120)}</div>`).join("")}</td>
+      <td><span class="badge ${f.status}">${f.status}</span><br><span class="reason">${f.reviewer||""}</span></td>
+      <td>
+        <button class="ok" onclick="setFinding(${f.id},'approved')">Approve</button>
+        <button class="danger" onclick="setFinding(${f.id},'rejected')">Reject</button>
+        <button class="ghost" onclick="setFinding(${f.id},'escalated')">Escalate</button>
+      </td></tr>`).join("");
+  }catch(e){ setStatus("Findings failed: "+e.message); }
+}
+async function setFinding(id, status){
+  try{ await api(`/api/findings/${id}/status`, {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({status, reviewer:"auditor"})});
+    setStatus(`Finding #${id} → ${status}`); await loadFindings(); await loadStats(); }
+  catch(e){ setStatus("Status change failed: "+e.message); }
+}
+$("uploadBtn").onclick = async ()=>{
+  const f = $("csvFile").files[0]; if(!f) return setStatus("Choose a CSV file first.");
+  const fd = new FormData(); fd.append("file", f);
+  try{ const r = await fetch("/api/upload-csv", {method:"POST", headers:H, body:fd}).then(x=>x.json().then(j=>({ok:x.ok,j})));
+    if(!r.ok) throw new Error(r.j.detail||"Upload failed");
+    setStatus(`Uploaded: ${r.j.inserted} inserted, ${r.j.skipped} skipped.`); await loadStats(); await loadHealth(); }
+  catch(e){ setStatus("Upload failed: "+e.message); }
+};
+$("genBtn").onclick = async ()=>{ try{ const r = await api("/api/generate-synthetic",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({count:2000})}); setStatus(`Generated ${r.inserted} synthetic transactions.`); await loadStats(); await loadHealth(); }catch(e){ setStatus("Generation failed: "+e.message); } };
+$("sampleBtn").onclick = async ()=>{ try{ const csv = await fetch("/static/sample_transactions.csv").then(r=>{if(!r.ok) throw new Error("Sample file not found — generate synthetic data instead"); return r.text();});
+  const fd = new FormData(); fd.append("file", new Blob([csv],{type:"text/csv"}), "sample_transactions.csv");
+  const r = await fetch("/api/upload-csv", {method:"POST", headers:H, body:fd}).then(x=>x.json().then(j=>({ok:x.ok,j})));
+  if(!r.ok) throw new Error(r.j.detail||"Upload failed");
+  setStatus(`Sample loaded: ${r.j.inserted} inserted.`); await loadStats(); await loadHealth(); }catch(e){ setStatus("Sample load failed: "+e.message); } };
+$("resetBtn").onclick = async ()=>{ if(!confirm("Delete all transactions, findings and documents?")) return; try{ await api("/api/reset",{method:"POST"}); setStatus("All data reset."); await loadStats(); await loadFindings(); await loadHealth(); }catch(e){ setStatus("Reset failed: "+e.message); } };
+$("analyzeBtn").onclick = async ()=>{ setStatus("Running analysis…"); try{ const r = await api("/api/analyze",{method:"POST"}); setStatus(`Analysed ${r.analyzed} transactions — ${r.findings_created} findings (${r.high_risk} high risk).`); await loadStats(); await loadFindings(); await loadHealth(); }catch(e){ setStatus("Analysis failed: "+e.message); } };
+$("filterBtn").onclick = loadFindings;
+$("docBtn").onclick = async ()=>{ const f = $("docFile").files[0]; if(!f) return setStatus("Choose a document first.");
+  const fd = new FormData(); fd.append("file", f);
+  try{ const r = await fetch("/api/documents/upload", {method:"POST", headers:H, body:fd}).then(x=>x.json().then(j=>({ok:x.ok,j})));
+    if(!r.ok) throw new Error(r.j.detail||"Upload failed"); setStatus(`Document uploaded: ${r.j.filename} (${r.j.chars} chars).`); }catch(e){ setStatus("Document upload failed: "+e.message); } };
+$("searchBtn").onclick = async ()=>{ const q = $("searchQ").value.trim(); if(!q) return setStatus("Enter a search query.");
+  try{ const r = await api("/api/documents/search",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:q,top_k:3})});
+    $("citations").innerHTML = r.citations.length ? r.citations.map(c=>`<div class="card" style="margin-top:8px"><b>${c.rule_id} — ${c.title}</b> <span class="reason">(score ${c.score})</span><div class="reason">${c.excerpt}</div></div>`).join("") : "No matching rules found.";
+  }catch(e){ setStatus("Search failed: "+e.message); } };
+$("reportBtn").onclick = async ()=>{ try{ const r = await api("/api/report"); $("reportOut").textContent = JSON.stringify(r, null, 2); }catch(e){ setStatus("Report failed: "+e.message); } };
+$("reportMdBtn").onclick = async ()=>{ try{ const r = await fetch("/api/report.md",{headers:H}); $("reportOut").textContent = await r.text(); }catch(e){ setStatus("Report failed: "+e.message); } };
+loadHealth(); loadStats(); loadFindings();
+</script>
+</body>
+</html>
