@@ -1,0 +1,203 @@
+date,vendor,amount,category,department,description
+2025-10-04,NorthBridge Consulting,7558.94,Consulting,Legal,Consulting expense — NorthBridge Consulting
+2025-04-24,NorthBridge Consulting,5649.22,Consulting,HR,Consulting expense — NorthBridge Consulting
+2025-10-16,CloudSoft Inc,1349.55,Software,Sales,Software expense — CloudSoft Inc
+2025-07-20,SkillUp Academy,761.01,Training,Operations,Training expense — SkillUp Academy
+2025-11-19,DataWorks Ltd,1520.21,Software,HR,Software expense — DataWorks Ltd
+2025-05-22,PaperTrail Supplies,92.55,Office Supplies,Finance,Office Supplies expense — PaperTrail Supplies
+2025-02-25,SocialReach Co,1953.44,Marketing,Sales,Marketing expense — SocialReach Co
+2025-05-25,PaperTrail Supplies,155.59,Office Supplies,Engineering,Office Supplies expense — PaperTrail Supplies
+2025-10-04,PaperTrail Supplies,117.83,Office Supplies,Legal,Office Supplies expense — PaperTrail Supplies
+2025-12-01,TechGear Supplies,436.06,Equipment,Legal,Equipment expense — TechGear Supplies
+2025-05-08,TechGear Supplies,1375.29,Equipment,Legal,Equipment expense — TechGear Supplies
+2025-11-05,NetConnect Telecom,579.66,Utilities,Operations,Utilities expense — NetConnect Telecom
+2025-02-27,CloudSoft Inc,1153.25,Software,Legal,Software expense — CloudSoft Inc
+2025-07-28,CityStay Hotels,519.58,Travel,HR,Travel expense — CityStay Hotels
+2025-05-04,CloudSoft Inc,1578.17,Software,Engineering,Software expense — CloudSoft Inc (duplicate invoice)
+2025-04-20,ProLearn Institute,857.32,Training,Sales,Training expense — ProLearn Institute
+2025-02-16,LabEquip Ltd,1558.56,Equipment,Legal,Equipment expense — LabEquip Ltd
+2025-05-15,SocialReach Co,2521.87,Marketing,HR,Marketing expense — SocialReach Co
+2025-03-28,CityPower Utility,474.42,Utilities,Finance,Utilities expense — CityPower Utility
+2025-02-25,SocialReach Co,1953.44,Marketing,Sales,Marketing expense — SocialReach Co (duplicate invoice)
+2025-01-06,SocialReach Co,3076.38,Marketing,HR,Marketing expense — SocialReach Co
+2025-09-11,PaperTrail Supplies,110.1,Office Supplies,Legal,Office Supplies expense — PaperTrail Supplies
+2025-11-28,ProLearn Institute,1440.81,Training,Finance,Training expense — ProLearn Institute
+2025-10-09,CityPower Utility,529.67,Utilities,Finance,Utilities expense — CityPower Utility
+2025-11-23,OfficeDepot Direct,37.52,Office Supplies,HR,Office Supplies expense — OfficeDepot Direct
+2025-08-24,SocialReach Co,2359.27,Marketing,Engineering,Marketing expense — SocialReach Co
+2025-07-10,CityPower Utility,414.97,Utilities,Operations,Utilities expense — CityPower Utility
+2025-06-29,DataWorks Ltd,964.09,Software,Operations,Software expense — DataWorks Ltd
+2025-03-11,BrightAds Media,1075.7,Marketing,Finance,Marketing expense — BrightAds Media
+2025-03-02,QuickCab Ltd,2260.5,Travel,HR,Travel expense — QuickCab Ltd
+2025-01-10,NetConnect Telecom,553.61,Utilities,Finance,Utilities expense — NetConnect Telecom
+2025-04-09,SkillUp Academy,870.93,Training,Operations,Training expense — SkillUp Academy
+2025-07-05,ProLearn Institute,879.2,Training,Finance,Training expense — ProLearn Institute
+2025-03-16,NorthBridge Consulting,6154.9,Consulting,Engineering,Consulting expense — NorthBridge Consulting
+2025-07-16,SkyLine Travel,920.88,Travel,Sales,Travel expense — SkyLine Travel
+2025-02-15,CityPower Utility,256.36,Utilities,Operations,Utilities expense — CityPower Utility
+2025-10-29,BrightAds Media,1979.96,Marketing,Sales,Marketing expense — BrightAds Media
+2025-02-16,LicenceHub,1094.79,Software,Engineering,Software expense — LicenceHub
+2025-11-22,Apex Partners,4551.39,Consulting,Finance,Consulting expense — Apex Partners
+2025-11-18,OfficeDepot Direct,187.8,Office Supplies,HR,Office Supplies expense — OfficeDepot Direct
+2025-03-05,NetConnect Telecom,434.32,Utilities,HR,Utilities expense — NetConnect Telecom
+2025-05-28,SkyLine Travel,530.81,Travel,Operations,Travel expense — SkyLine Travel
+2025-01-16,NetConnect Telecom,420.7,Utilities,Finance,Utilities expense — NetConnect Telecom
+2025-11-27,Apex Partners,4297.69,Consulting,Operations,Consulting expense — Apex Partners
+2025-08-23,Unknown Vendor LLC,4875.35,Office Supplies,HR,Office Supplies expense — OfficeDepot Direct — vendor not on approved list
+2025-10-08,BrightAds Media,1341.46,Marketing,Legal,Marketing expense — BrightAds Media
+2025-10-17,PaperTrail Supplies,189.77,Office Supplies,Operations,Office Supplies expense — PaperTrail Supplies
+2025-05-04,CloudSoft Inc,1578.17,Software,Engineering,Software expense — CloudSoft Inc
+2025-08-20,BrightAds Media,2229.46,Marketing,Legal,Marketing expense — BrightAds Media
+2025-02-10,PaperTrail Supplies,209.84,Office Supplies,Operations,Office Supplies expense — PaperTrail Supplies
+2025-09-06,OfficeDepot Direct,226.66,Office Supplies,Engineering,Office Supplies expense — OfficeDepot Direct
+2025-05-04,LabEquip Ltd,1140.86,Equipment,Legal,Equipment expense — LabEquip Ltd
+2025-01-14,PaperTrail Supplies,163.69,Office Supplies,Legal,Office Supplies expense — PaperTrail Supplies
+2025-11-03,PaperTrail Supplies,302.21,Office Supplies,Legal,Office Supplies expense — PaperTrail Supplies
+2025-11-14,PaperTrail Supplies,156.55,Office Supplies,HR,Office Supplies expense — PaperTrail Supplies
+2025-06-08,Unknown Vendor LLC,6488.34,Travel,HR,Travel expense — QuickCab Ltd — vendor not on approved list
+2025-04-13,PaperTrail Supplies,147.69,Office Supplies,Operations,Office Supplies expense — PaperTrail Supplies
+2025-09-06,Meridian Advisory,4552.44,Consulting,Legal,Consulting expense — Meridian Advisory
+2025-02-08,SocialReach Co,2379.62,Marketing,Finance,Marketing expense — SocialReach Co
+2025-01-28,SkillUp Academy,1146.43,Training,Sales,Training expense — SkillUp Academy
+2025-07-31,SocialReach Co,1197.45,Marketing,Sales,Marketing expense — SocialReach Co
+2025-10-04,BrightAds Media,1879.0,Marketing,Engineering,Marketing expense — BrightAds Media
+2025-02-18,Apex Partners,3383.93,Consulting,Sales,Consulting expense — Apex Partners
+2025-09-23,TechGear Supplies,993.81,Equipment,Engineering,Equipment expense — TechGear Supplies
+2025-07-31,LicenceHub,1329.91,Software,Engineering,Software expense — LicenceHub
+2025-05-08,SkyLine Travel,1070.46,Travel,Engineering,Travel expense — SkyLine Travel
+2025-10-09,LicenceHub,1236.96,Software,Sales,Software expense — LicenceHub
+2025-04-13,ProLearn Institute,653.92,Training,Engineering,Training expense — ProLearn Institute
+2025-03-07,OfficeDepot Direct,154.92,Office Supplies,Operations,Office Supplies expense — OfficeDepot Direct
+2025-07-20,SkillUp Academy,1401.08,Training,Operations,Training expense — SkillUp Academy
+2025-10-05,CloudSoft Inc,1041.54,Software,Legal,Software expense — CloudSoft Inc
+2025-01-22,NetConnect Telecom,392.48,Utilities,Sales,Utilities expense — NetConnect Telecom
+2025-06-29,PaperTrail Supplies,182.0,Office Supplies,Sales,Office Supplies expense — PaperTrail Supplies
+2025-11-11,NorthBridge Consulting,4997.12,Consulting,Sales,Consulting expense — NorthBridge Consulting
+2025-04-07,ProLearn Institute,1525.75,Training,Finance,Training expense — ProLearn Institute
+2025-03-26,BrightAds Media,1975.2,Marketing,Engineering,Marketing expense — BrightAds Media
+2025-07-31,SocialReach Co,3035.16,Marketing,Operations,Marketing expense — SocialReach Co
+2025-03-18,CityPower Utility,421.48,Utilities,Sales,Utilities expense — CityPower Utility
+2025-06-16,PaperTrail Supplies,182.11,Office Supplies,Finance,Office Supplies expense — PaperTrail Supplies
+2025-11-06,Meridian Advisory,5384.66,Consulting,HR,Consulting expense — Meridian Advisory
+2025-09-05,OfficeDepot Direct,255.33,Office Supplies,Legal,Office Supplies expense — OfficeDepot Direct
+2025-11-09,OfficeDepot Direct,197.29,Office Supplies,Legal,Office Supplies expense — OfficeDepot Direct
+2025-11-12,PaperTrail Supplies,177.63,Office Supplies,Legal,Office Supplies expense — PaperTrail Supplies
+2025-11-03,PaperTrail Supplies,150.7,Office Supplies,Sales,Office Supplies expense — PaperTrail Supplies
+2025-09-24,ProLearn Institute,976.54,Training,Legal,Training expense — ProLearn Institute
+2025-03-05,NorthBridge Consulting,2641.05,Consulting,Legal,Consulting expense — NorthBridge Consulting
+2025-02-10,QuickCab Ltd,656.86,Travel,Engineering,Travel expense — QuickCab Ltd
+2025-02-25,QuickCab Ltd,981.09,Travel,Legal,Travel expense — QuickCab Ltd
+2025-10-08,CityPower Utility,142.95,Utilities,Operations,Utilities expense — CityPower Utility
+2025-05-23,OfficeDepot Direct,222.97,Office Supplies,Legal,Office Supplies expense — OfficeDepot Direct
+2025-08-23,PaperTrail Supplies,265.01,Office Supplies,Engineering,Office Supplies expense — PaperTrail Supplies
+2025-09-16,NorthBridge Consulting,5657.97,Consulting,Operations,Consulting expense — NorthBridge Consulting
+2025-02-16,OfficeDepot Direct,170.72,Office Supplies,Sales,Office Supplies expense — OfficeDepot Direct
+2025-08-12,LabEquip Ltd,2069.29,Equipment,HR,Equipment expense — LabEquip Ltd
+2025-11-29,NetConnect Telecom,629.01,Utilities,Sales,Utilities expense — NetConnect Telecom
+2025-08-19,CityPower Utility,319.91,Utilities,Sales,Utilities expense — CityPower Utility
+2025-11-07,BrightAds Media,3554.38,Marketing,Finance,Marketing expense — BrightAds Media
+2025-03-24,ProLearn Institute,475.34,Training,Finance,Training expense — ProLearn Institute
+2025-08-04,SkillUp Academy,876.13,Training,Engineering,Training expense — SkillUp Academy
+2025-04-21,NetConnect Telecom,568.3,Utilities,Finance,Utilities expense — NetConnect Telecom
+2025-12-01,CityStay Hotels,785.89,Travel,HR,Travel expense — CityStay Hotels
+2025-11-24,DataWorks Ltd,1248.12,Software,Operations,Software expense — DataWorks Ltd
+2025-05-06,QuickCab Ltd,405.38,Travel,Finance,Travel expense — QuickCab Ltd
+2025-07-19,SkillUp Academy,1214.16,Training,Engineering,Training expense — SkillUp Academy
+2025-08-03,Meridian Advisory,3629.6,Consulting,Engineering,Consulting expense — Meridian Advisory
+2025-04-24,ProLearn Institute,979.77,Training,Finance,Training expense — ProLearn Institute
+2025-03-23,SkillUp Academy,1481.07,Training,Finance,Training expense — SkillUp Academy
+2025-02-18,SocialReach Co,4068.96,Marketing,HR,Marketing expense — SocialReach Co
+2025-01-22,LicenceHub,1494.83,Software,Operations,Software expense — LicenceHub
+2025-11-24,CityPower Utility,317.46,Utilities,Finance,Utilities expense — CityPower Utility
+2025-08-27,NetConnect Telecom,641.92,Utilities,Engineering,Utilities expense — NetConnect Telecom
+2025-05-22,TechGear Supplies,1198.27,Equipment,Legal,Equipment expense — TechGear Supplies
+2025-03-02,SkyLine Travel,3066.57,Travel,Engineering,Travel expense — SkyLine Travel
+2025-05-13,TechGear Supplies,1738.57,Equipment,Legal,Equipment expense — TechGear Supplies
+2025-09-29,NetConnect Telecom,483.4,Utilities,Engineering,Utilities expense — NetConnect Telecom
+2025-08-06,NorthBridge Consulting,3859.77,Consulting,Legal,Consulting expense — NorthBridge Consulting
+2025-08-20,LabEquip Ltd,1644.24,Equipment,Legal,Equipment expense — LabEquip Ltd
+2025-01-13,LicenceHub,1368.1,Software,Operations,Software expense — LicenceHub
+2025-11-26,CityPower Utility,572.43,Utilities,Legal,Utilities expense — CityPower Utility
+2025-09-12,ProLearn Institute,620.89,Training,Finance,Training expense — ProLearn Institute
+2025-11-10,SocialReach Co,981.75,Marketing,Operations,Marketing expense — SocialReach Co
+2025-06-12,SkyLine Travel,1256.29,Travel,Sales,Travel expense — SkyLine Travel
+2025-01-08,PaperTrail Supplies,151.24,Office Supplies,Operations,Office Supplies expense — PaperTrail Supplies
+2025-08-27,NetConnect Telecom,245.63,Utilities,Sales,Utilities expense — NetConnect Telecom
+2025-02-26,BrightAds Media,2473.37,Marketing,Engineering,Marketing expense — BrightAds Media
+2025-05-24,CityPower Utility,499.92,Utilities,Operations,Utilities expense — CityPower Utility
+2025-10-04,SkillUp Academy,648.45,Training,Engineering,Training expense — SkillUp Academy
+2025-10-23,OfficeDepot Direct,97.89,Office Supplies,Engineering,Office Supplies expense — OfficeDepot Direct
+2025-06-08,LabEquip Ltd,2115.97,Equipment,Legal,Equipment expense — LabEquip Ltd
+2025-10-14,LabEquip Ltd,1289.11,Equipment,Legal,Equipment expense — LabEquip Ltd
+2025-01-24,SkillUp Academy,1040.97,Training,Operations,Training expense — SkillUp Academy
+2025-09-12,LabEquip Ltd,781.77,Equipment,Sales,Equipment expense — LabEquip Ltd
+2025-05-13,CityStay Hotels,535.12,Travel,Legal,Travel expense — CityStay Hotels
+2025-10-15,CityStay Hotels,1130.68,Travel,HR,Travel expense — CityStay Hotels
+2025-08-09,ProLearn Institute,612.4,Training,Finance,Training expense — ProLearn Institute
+2025-02-11,PaperTrail Supplies,154.52,Office Supplies,Legal,Office Supplies expense — PaperTrail Supplies
+2025-06-16,LicenceHub,1303.0,Software,Engineering,Software expense — LicenceHub
+2025-09-07,SkyLine Travel,672.52,Travel,HR,Travel expense — SkyLine Travel
+2025-02-13,NorthBridge Consulting,4286.97,Consulting,Engineering,Consulting expense — NorthBridge Consulting
+2025-06-24,SkillUp Academy,973.23,Training,Legal,Training expense — SkillUp Academy
+2025-04-13,DataWorks Ltd,761.96,Software,HR,Software expense — DataWorks Ltd
+2025-02-16,SocialReach Co,3028.4,Marketing,Operations,Marketing expense — SocialReach Co
+2025-06-05,SocialReach Co,2110.2,Marketing,Finance,Marketing expense — SocialReach Co
+2025-07-16,PaperTrail Supplies,132.52,Office Supplies,Operations,Office Supplies expense — PaperTrail Supplies
+2025-06-13,TechGear Supplies,1942.41,Equipment,Engineering,Equipment expense — TechGear Supplies
+2025-05-02,SocialReach Co,2303.71,Marketing,HR,Marketing expense — SocialReach Co
+2025-08-01,ProLearn Institute,541.29,Training,Finance,Training expense — ProLearn Institute
+2025-09-23,SocialReach Co,2570.61,Marketing,Legal,Marketing expense — SocialReach Co
+2025-07-14,ProLearn Institute,702.5,Training,Operations,Training expense — ProLearn Institute
+2025-05-20,SkillUp Academy,1403.99,Training,Operations,Training expense — SkillUp Academy
+2025-02-11,OfficeDepot Direct,202.92,Office Supplies,Finance,Office Supplies expense — OfficeDepot Direct
+2025-02-22,OfficeDepot Direct,104.18,Office Supplies,Sales,Office Supplies expense — OfficeDepot Direct
+2025-06-01,CityStay Hotels,1317.1,Travel,Sales,Travel expense — CityStay Hotels
+2025-06-08,TechGear Supplies,937.06,Equipment,Sales,Equipment expense — TechGear Supplies
+2025-06-19,SocialReach Co,1282.61,Marketing,Engineering,Marketing expense — SocialReach Co
+2025-03-14,CityPower Utility,250.31,Utilities,Finance,Utilities expense — CityPower Utility
+2025-08-19,Apex Partners,4143.1,Consulting,HR,Consulting expense — Apex Partners
+2025-07-02,LicenceHub,389.62,Software,Finance,Software expense — LicenceHub
+2025-08-20,PaperTrail Supplies,94.33,Office Supplies,Operations,Office Supplies expense — PaperTrail Supplies
+2025-03-30,LicenceHub,1522.76,Software,Legal,Software expense — LicenceHub
+2025-04-14,LicenceHub,15000.0,Software,HR,"Software expense — LicenceHub — round-amount payment, no invoice ref"
+2025-05-21,NorthBridge Consulting,5110.15,Consulting,Legal,Consulting expense — NorthBridge Consulting
+2025-01-26,NorthBridge Consulting,5948.6,Consulting,Engineering,Consulting expense — NorthBridge Consulting
+2025-09-06,CityPower Utility,135.36,Utilities,Legal,Utilities expense — CityPower Utility
+2025-02-22,PaperTrail Supplies,125.57,Office Supplies,Finance,Office Supplies expense — PaperTrail Supplies
+2025-02-21,CityStay Hotels,750.87,Travel,Legal,Travel expense — CityStay Hotels
+2025-03-02,PaperTrail Supplies,123.59,Office Supplies,Engineering,Office Supplies expense — PaperTrail Supplies
+2025-03-11,QuickCab Ltd,1119.7,Travel,HR,Travel expense — QuickCab Ltd
+2025-04-25,NetConnect Telecom,502.56,Utilities,Operations,Utilities expense — NetConnect Telecom
+2025-06-09,BrightAds Media,1991.26,Marketing,Engineering,Marketing expense — BrightAds Media
+2025-04-06,DataWorks Ltd,15000.0,Software,Engineering,"Software expense — DataWorks Ltd — round-amount payment, no invoice ref"
+2025-11-15,BrightAds Media,2803.05,Marketing,Operations,Marketing expense — BrightAds Media
+2025-09-13,QuickCab Ltd,975.73,Travel,Sales,Travel expense — QuickCab Ltd
+2025-03-02,CloudSoft Inc,1602.66,Software,Sales,Software expense — CloudSoft Inc
+2025-08-27,CityPower Utility,421.44,Utilities,HR,Utilities expense — CityPower Utility
+2025-06-15,BrightAds Media,1354.14,Marketing,Finance,Marketing expense — BrightAds Media
+2025-04-30,LabEquip Ltd,2615.95,Equipment,Engineering,Equipment expense — LabEquip Ltd
+2025-06-27,CityStay Hotels,696.96,Travel,Operations,Travel expense — CityStay Hotels
+2025-09-21,PaperTrail Supplies,132.79,Office Supplies,Engineering,Office Supplies expense — PaperTrail Supplies
+2025-08-18,SkyLine Travel,200.49,Travel,Sales,Travel expense — SkyLine Travel
+2025-10-27,ProLearn Institute,959.01,Training,HR,Training expense — ProLearn Institute
+2025-06-08,DataWorks Ltd,1825.37,Software,Engineering,Software expense — DataWorks Ltd
+2025-08-29,SkillUp Academy,999.98,Training,Operations,Training expense — SkillUp Academy
+2025-02-01,SocialReach Co,1742.41,Marketing,Operations,Marketing expense — SocialReach Co
+2025-04-05,BrightAds Media,595.22,Marketing,Engineering,Marketing expense — BrightAds Media
+2025-11-20,NorthBridge Consulting,6005.56,Consulting,Engineering,Consulting expense — NorthBridge Consulting
+2025-07-29,PaperTrail Supplies,64.0,Office Supplies,Legal,Office Supplies expense — PaperTrail Supplies
+2025-09-02,CloudSoft Inc,799.86,Software,Legal,Software expense — CloudSoft Inc
+2025-08-01,DataWorks Ltd,755.12,Software,Engineering,Software expense — DataWorks Ltd
+2025-09-26,TechGear Supplies,1654.95,Equipment,Operations,Equipment expense — TechGear Supplies
+2025-04-06,Meridian Advisory,3429.72,Consulting,Engineering,Consulting expense — Meridian Advisory
+2025-01-26,OfficeDepot Direct,159.39,Office Supplies,Legal,Office Supplies expense — OfficeDepot Direct
+2025-10-20,SkyLine Travel,893.91,Travel,Engineering,Travel expense — SkyLine Travel
+2025-02-28,CityPower Utility,343.57,Utilities,Operations,Utilities expense — CityPower Utility
+2025-11-26,BrightAds Media,3997.14,Marketing,Legal,Marketing expense — BrightAds Media
+2025-05-15,ProLearn Institute,1206.73,Training,Operations,Training expense — ProLearn Institute
+2025-02-22,NetConnect Telecom,154.1,Utilities,Finance,Utilities expense — NetConnect Telecom
+2025-03-31,Meridian Advisory,3871.34,Consulting,Finance,Consulting expense — Meridian Advisory
+2025-07-04,DataWorks Ltd,1199.16,Software,Finance,Software expense — DataWorks Ltd
+2025-07-14,TechGear Supplies,1444.22,Equipment,Engineering,Equipment expense — TechGear Supplies
+2025-02-11,SkyLine Travel,1338.48,Travel,Finance,Travel expense — SkyLine Travel
+2025-10-26,CityPower Utility,345.22,Utilities,Finance,Utilities expense — CityPower Utility
