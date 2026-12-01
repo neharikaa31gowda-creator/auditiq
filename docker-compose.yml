@@ -1,0 +1,14 @@
+services:
+  auditiq:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      AUDITIQ_API_KEY: ${AUDITIQ_API_KEY:-dev-auditiq-key}
+      DATABASE_URL: sqlite:///./auditiq.db
+    volumes:
+      - auditiq-data:/app
+    restart: unless-stopped
+
+volumes:
+  auditiq-data:
