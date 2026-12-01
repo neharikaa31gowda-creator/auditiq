@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+auditiq.db
+test_auditiq.db
+*.db
+.pytest_cache/
